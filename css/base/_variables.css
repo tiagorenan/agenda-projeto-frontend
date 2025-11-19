@@ -1,0 +1,39 @@
+/* css/base/_variables.css */
+
+:root {
+    /* =================== CORES PRINCIPAIS =================== */
+    /* 🎨 Cores Funcionais */
+    --color-primary: #007bff;        /* Azul (Para links, botões, header de destaque) */
+    --color-secondary: #6c757d;      /* Cinza médio (Para texto secundário ou bordas) */
+    --color-success: #28a745;        /* Verde (Para confirmações/tarefas concluídas) */
+    --color-danger: #dc3545;         /* Vermelho (Para erros/exclusão) */
+    
+    /* 🖼️ Cores Neutras (Fundo e Texto) */
+    --color-background: #f8f9fa;     /* Fundo claro da página (quase branco) */
+    --color-surface: #ffffff;        /* Fundo de cards, caixas e artigos */
+    --color-text-dark: #212529;      /* Preto/Grafite para textos principais */
+    --color-text-light: #f8f9fa;     /* Branco para textos sobre fundo escuro */
+    --color-border: #dee2e6;         /* Cinza claro para linhas e bordas */
+
+
+    /* =================== TIPOGRAFIA =================== */
+    /* 🔡 Fontes */
+    --font-primary: 'Arial', sans-serif;         /* Fonte principal do corpo do texto */
+    --font-heading: 'Georgia', serif;            /* Fonte para títulos (H1, H2) */
+
+    /* 📏 Tamanhos */
+    --font-size-base: 1rem;       /* Tamanho base (16px) */
+    --font-size-sm: 0.875rem;     /* Tamanho pequeno */
+    --font-size-lg: 1.25rem;      /* Tamanho grande */
+
+
+    /* =================== ESPAÇAMENTO e LAYOUT =================== */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;            /* Espaçamento médio (16px) */
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 3rem;
+
+    --border-radius: 0.25rem;      /* Cantos arredondados */
+    --max-width: 1200px;           /* Largura máxima do conteúdo */
+}

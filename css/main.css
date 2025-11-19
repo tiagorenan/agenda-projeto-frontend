@@ -1,0 +1,19 @@
+/* Importando a Pasta Base do CSS */
+
+@import url('base/__reset.css'); /* Limpa estilos padrão do navegador.*/
+@import url('./base/_typography.css');/*Estilos base de H1, p, strong, etc*/
+@import url('./base/_variables.css ');/* Define variáveis de cores e fontes.*/
+
+/* 2. Layout (Estrutura principal) */
+@import url('layout/_grid.css');/* Layouts de grid/flexbox e classes globais de espaçamento (ex: .container).*/
+@import url( './layout/_header.css');/* Estilos para o bloco .header e seus elementos.*/
+@import url('./layout/footer.css');/* Estilos para o bloco .footer e seus elementos.*/
+
+
+/* 3. Componentes (Itens reutilizáveis) */
+@import url('./components/_buttons.css');/* Estilos de botões.*/
+@import url('./components/_forms.css');/* Estilos de campos de login*/
+
+
+
+

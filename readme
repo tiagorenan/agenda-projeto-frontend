@@ -1,0 +1,13 @@
+css/
+├── base/          
+│   ├── _reset.css      # Limpa estilos padrão do navegador.
+│   ├── _variables.css  # Define variáveis de cores e fontes.
+│   └── _typography.css # Estilos base de H1, p, strong, etc.
+├── layout/        
+│   ├── _grid.css       # Layouts de grid/flexbox e classes globais de espaçamento (ex: .container).
+│   ├── _header.css     # Estilos para o bloco .header e seus elementos.
+│   ├── _footer.css     # Estilos para o bloco .footer e seus elementos.
+├── components/    
+│   ├── _buttons.css    # Estilos de botões.
+│   └── _forms.css      # Estilos de campos de login.
+└── main.css       # O único arquivo que você linka no HTML.
