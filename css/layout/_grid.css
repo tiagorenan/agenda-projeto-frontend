@@ -1,0 +1,69 @@
+/*Estrutura da pagian Index*/
+.container{
+    display: grid;
+    grid-template-rows: 2fr 4fr 1fr;
+}
+.header--index{
+    display: grid;
+    grid-template-columns: minmax(40px, 150px) auto;
+    background-color: var(--color-header);
+}
+
+
+.header__nav{
+    display: grid;
+    grid-template-rows: 2;
+    
+}
+.header__title-group{
+    display: flex;
+    
+}
+
+.main--index{
+    display: grid;
+    background-color: var(--color-background );
+    justify-items: center;
+    grid-template-columns: 1fr;
+}
+
+.main__content{
+    display: grid;
+    justify-items: center;
+    gap: 15px;
+    background-color: gray;
+}
+
+.main__subtitle{
+    grid-row:  1 ;
+    
+
+}
+
+.main__feature--routine{
+    grid-row: 2;
+    background-color: rgb(158, 150, 150);
+    padding: 10px;
+}
+
+.main__feature--specific{
+    grid-row:2;
+    background-color: rgb(158, 150, 150);
+    padding:10px
+}
+.rodape--index{
+    grid-row: 3;   
+    background-color: var(--color-header);
+    box-shadow: 1px -2px 3px black;
+    text-align: center;
+}
+
+
+/*Estrutura da pagian Definir Rotina*/
+
+
+
+/*Estrutura da página Definir Tarefas*/
+
+
+/*Estrutura da pagina Minhas Atividadades*/

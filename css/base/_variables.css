@@ -1,30 +1,32 @@
 /* css/base/_variables.css */
 
+
 :root {
     /* =================== CORES PRINCIPAIS =================== */
     /* 🎨 Cores Funcionais */
-    --color-primary: #007bff;        /* Azul (Para links, botões, header de destaque) */
-    --color-secondary: #6c757d;      /* Cinza médio (Para texto secundário ou bordas) */
-    --color-success: #28a745;        /* Verde (Para confirmações/tarefas concluídas) */
-    --color-danger: #dc3545;         /* Vermelho (Para erros/exclusão) */
+    --color-primary: #050505;        /* Azul (Para links, botões, header de destaque) */
+    --color-secondary: #6c757d;      /* Para texto secundário ou bordas */
+    --color-check: #28a745;        /* (Para confirmações/tarefas concluídas) */
+    --color-ativ-urgente: #D93800;         /*(Para erros/exclusão) */
     
     /* 🖼️ Cores Neutras (Fundo e Texto) */
-    --color-background: #f8f9fa;     /* Fundo claro da página (quase branco) */
-    --color-surface: #ffffff;        /* Fundo de cards, caixas e artigos */
+    --color-background: #E8C39E;     /* Fundo claro da página  */
+    --color-surface: #F5E2C9;        /* Fundo de cards, caixas e artigos */
     --color-text-dark: #212529;      /* Preto/Grafite para textos principais */
     --color-text-light: #f8f9fa;     /* Branco para textos sobre fundo escuro */
-    --color-border: #dee2e6;         /* Cinza claro para linhas e bordas */
-
+    --color-border: #8C8C8C;         /* Cinza claro para linhas e bordas */
+    --color-header: #262627;
+    --color-footer: #262627;
 
     /* =================== TIPOGRAFIA =================== */
     /* 🔡 Fontes */
-    --font-primary: 'Arial', sans-serif;         /* Fonte principal do corpo do texto */
-    --font-heading: 'Georgia', serif;            /* Fonte para títulos (H1, H2) */
-
+    --font_titulo-header: 'Adelia';
+    --font_titulo-main : 'CaviarDreams';
+    
     /* 📏 Tamanhos */
-    --font-size-base: 1rem;       /* Tamanho base (16px) */
-    --font-size-sm: 0.875rem;     /* Tamanho pequeno */
-    --font-size-lg: 1.25rem;      /* Tamanho grande */
+    --font-size-base: 0.81rem;       /* Tamanho base (16px) */
+    --font-size-sm: 0.70rem;     /* Tamanho pequeno */
+    --font-size-lg: 1rem;      /* Tamanho grande */
 
 
     /* =================== ESPAÇAMENTO e LAYOUT =================== */

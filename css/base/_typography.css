@@ -1,0 +1,37 @@
+@font-face {
+    font-family: 'CaviarDreams'; /* Nome que você usará no seu CSS */
+    src: url('../../fontes_texto/CaviarDreams.ttf') format('truetype'); /* Caminho para a fonte regular */
+    font-weight: normal;
+    font-style: normal;
+    
+}
+@font-face {
+    font-family: 'adelia';
+    src: url('../../fontes_texto/adelia.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.footer{
+    text-align: center;
+    color: #f8f9fa;
+    font-family: var(--font_titulo-header);
+    font-size: var(--font-size-sm);
+}
+
+.main{
+    text-align: justify;
+    color: var(--color-text-dark);
+    font-family: var(--font_titulo-main) ;
+}
+
+.header{
+    text-align: center;
+    color: #f8f9fa;
+    font-family: var(--font_titulo-main);
+    font-size: var(--font-size-base);
+}
+.header__title-group{
+    font-family: var(--font_titulo-header);
+    font-size: var(--font-size-sl);
+}

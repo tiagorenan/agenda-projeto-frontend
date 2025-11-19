@@ -1,0 +1,46 @@
+::before, ::after{
+    box-sizing: border-box;
+}
+
+body, 
+h1, h2, h3, h4, h5, h6, 
+p,
+figure,
+blockquote,
+dl, dd{
+    margin: 0;
+}
+
+/* Resposta a Mídia (Imagens/Vídeos) */
+img, picture, video, canvas, svg{
+    /* Garante que imagens não excedam a largura do seu container pai, 
+       tornando-as responsivas por padrão. */
+    max-width: 100%;
+    /* Garante que o display seja block para evitar espaços indesejados abaixo de imagens. */
+    display: block;
+}
+
+/* Remoção de Paddings e Estilos de Lista */
+ul, ol{
+   /* Remove as margens e paddings padrão de listas. */
+    margin: 0;
+    padding: 0;
+    /* Remove os marcadores padrão (bolinhas ou números). */
+    list-style: none;
+}
+
+/* Estilos de Formulários e Links */
+input,
+button,
+textarea,
+select {
+    /* Padroniza a herança de fontes para elementos de formulário, que muitas vezes não herdam por padrão. */
+    font: inherit; 
+}
+
+/* Ancoras (Links) */
+a {
+    /* Remove o sublinhado padrão dos links, se desejar um estilo limpo. 
+       Você pode reativar isso ou definir um estilo específico no seu _typography.css. */
+    text-decoration: none; 
+}
